@@ -219,6 +219,9 @@ vendor.media.omx=0
 # MTE
 ro.arm64.memtag.bootctl_supported=1
 
+# OEM unlock
+ro.oem_unlock_supported=1
+
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 ro.vendor.perf.scroll_opt=1
