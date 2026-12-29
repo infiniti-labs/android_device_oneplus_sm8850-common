@@ -890,7 +890,6 @@ odm/firmware/secure_ta/cryptoeng.b08
 odm/firmware/secure_ta/cryptoeng.mdt
 odm/lib64/lib_cryptoeng_api.so
 odm/lib64/libqsee_keybox_ca.so
-odm/lib64/vendor.oplus.hardware.cryptoeng-V1-ndk.so
 odm/lib64/vendor.oplus.hardware.cryptoeng@1.0.so
 odm/lib64/vendor.oplus.hardware.fido.fido2ca-V1-ndk.so
 odm/lib64/vendor.oplus.hardware.fido.fidoca-V1-ndk.so
