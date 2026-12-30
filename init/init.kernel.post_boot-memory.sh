@@ -43,8 +43,8 @@ function configure_zram_parameters() {
 	let zRamSizeMB="( $RamSizeGB * 1024 ) * 3 / 4"
 
 	# use MB avoid 32 bit overflow
-	if [ $zRamSizeMB -gt 6144 ]; then
-		let zRamSizeMB=6144
+	if [ $zRamSizeMB -gt 8192 ]; then
+		let zRamSizeMB=8192
 	fi
 
 	# And enable lz4 zram compression for Go targets.
@@ -132,8 +132,8 @@ function configure_vm_params() {
 	# Set the min_free_kbytes and watermark_scale_factor
 	if [ $RamSizeGB -gt 8 ] && [ $RamSizeGB -le 16 ]; then
 		# 12GB, 16GB
-		MinFreeKbytes=11584
-		WatermarkScale=30
+		MinFreeKbytes=23168
+		WatermarkScale=65
 	elif [ $RamSizeGB -gt 6 ] && [ $RamSizeGB -le 8 ]; then
 		# 8GB
 		MinFreeKbytes=11584
