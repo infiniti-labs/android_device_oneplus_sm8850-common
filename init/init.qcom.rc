@@ -101,6 +101,11 @@ on init
     chown root system /sys/fs/cgroup/memory/bg/tasks
     chmod 0660 /sys/fs/cgroup/memory/bg/tasks
 
+    # Favor visible apps when the CPUs are busy
+    write /dev/cpuctl/top-app/cpu.shares 5120
+    write /dev/cpuctl/foreground/cpu.shares 4096
+    write /dev/cpuctl/foreground_window/cpu.shares 4096
+
 on post-fs
 
 on early-boot
